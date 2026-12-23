@@ -2,7 +2,7 @@
 
 I'm a **Freelance Developer** based in indonesia. Now, I'm focussed on Fullstack & Backend Development. I can do remote work for any place and any time in the world.
 
-I'm Joined on Github **10** years ago. Since then I pushed **1573** commits, opened **1** issues, submitted **24** pull requests, received **0** stars across **73** personal projects and contributed to **0** public repositories.
+I'm Joined on Github **10** years ago. Since then I pushed **1597** commits, opened **1** issues, submitted **27** pull requests, received **0** stars across **75** personal projects and contributed to **0** public repositories.
 I most used programing languages across my projects:
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?flat&logo=laravel&logoColor=white)
@@ -14,8 +14,8 @@ I most used programing languages across my projects:
 ![JavaScript](https://img.shields.io/badge/-JavaScript-%23f1e05a?style=flat&logo=JavaScript&logoColor=white)
 ![Blade](https://img.shields.io/badge/-Blade-%23f7523f?style=flat&logo=Blade&logoColor=white)
 ![CSS](https://img.shields.io/badge/-CSS-%23663399?style=flat&logo=CSS&logoColor=white)
-![HTML](https://img.shields.io/badge/-HTML-%23e34c26?style=flat&logo=HTML&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-%233178c6?style=flat&logo=TypeScript&logoColor=white)
+![HTML](https://img.shields.io/badge/-HTML-%23e34c26?style=flat&logo=HTML&logoColor=white)
 ![Other](https://img.shields.io/badge/-Other-%23ededed?style=flat&logo=Other&logoColor=white)
 
 Find out more about me & feel free to say hello through any of the social links below:
